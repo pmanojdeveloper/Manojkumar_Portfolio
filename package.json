@@ -1,0 +1,11 @@
+{
+  "name": "manojkumar-poola-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio of Manojkumar Poola - Full Stack PHP Developer",
+  "scripts": {
+    "start": "npx --yes serve ."
+  },
+  "keywords": ["portfolio", "php-developer", "full-stack"],
+  "author": "Manojkumar Poola",
+  "license": "MIT"
+}
